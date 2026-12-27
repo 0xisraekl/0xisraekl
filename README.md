@@ -1,46 +1,64 @@
 
 # Hey, I'm Israel 👋
 
-I'm building at the intersection of software engineering, artificial intelligence, and business.
+I'm a developer passionate about software engineering, artificial intelligence, and decentralized technologies. Driven by curiosity, innovation, and the challenge of turning complex problems into impactful software.
 
-Currently an SDR at Datadog, with a background in sales, go-to-market strategy, and customer acquisition. My focus is translating real-world business problems into practical software solutions.
+I'm continuously expanding my technical capabilities through hands-on development, experimentation, and independent research.
 
-## Areas of Focus
+## ⚡ Technical Focus
 
-- AI infrastructure and agentic systems
-- Full-stack application development
-- API design and workflow automation
-- LLM orchestration and model routing
-- Blockchain, DeFi, and on-chain applications
-- Product development and distribution strategy
+- Full-stack software engineering
+- AI infrastructure and autonomous agents
+- Backend architecture and API development
+- Blockchain and distributed systems
+- Cryptocurrency, Web3, and decentralized finance (DeFi)
+- Smart contracts and on-chain data
+- Intelligent automation
 
-## Current Projects
+## 🛠️ Technologies I'm Working With & Exploring
 
-### [BYOK](https://github.com/0xisraekl/byok)
-A local-first model-routing proxy for AI agent frameworks, focused on balancing inference quality, computational cost, and data privacy across multiple model providers.
+| Domain | Technologies |
+|---|---|
+| Languages | Python, JavaScript, TypeScript, SQL |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | FastAPI, Node.js, REST APIs |
+| Databases | PostgreSQL, Supabase, SQLite |
+| Infrastructure | Docker, Git, GitHub, Vercel |
+| AI | LLMs, AI agents, model orchestration |
+| Web3 | Ethereum, Solidity, smart contracts, DeFi |
+
+## 🚀 Current Projects
+
+### BYOK
+A local-first AI model-routing proxy focused on intelligent model selection, inference efficiency, and data privacy.
 
 ### howtheygot.com
-A research project exploring how companies acquire their first customers, identify distribution channels, and develop repeatable growth mechanisms.
+A research-driven project exploring customer acquisition, distribution strategies, and technology-driven growth.
 
-## Technical Interests & Stack
+## 🔬 Research Interests
 
-- Languages: Python, JavaScript, TypeScript, SQL
-- Frontend: React, Next.js, Tailwind CSS
-- Backend: FastAPI, Node.js, REST APIs
-- Databases: PostgreSQL, Supabase, SQLite
-- Infrastructure: Git, GitHub, Docker, Vercel
-- AI: LLM integration, intelligent agents, and automation
+- The convergence of AI and crypto
+- Autonomous on-chain agents
+- Decentralized infrastructure
+- Blockchain analytics and market intelligence
+- Algorithmic trading systems
+- Emerging technologies and their commercial applications
 
-I'm actively developing my engineering skills through hands-on projects, structured computer science education, and open-source development.
+## 🧠 Engineering Philosophy
 
-## Engineering Philosophy
+I believe exceptional engineers are defined by their curiosity, adaptability, discipline, and ability to solve meaningful problems.
 
-- Build around real problems.
-- Prioritize simplicity and maintainability.
-- Understand the systems behind the abstractions.
-- Validate ideas through experimentation.
-- Continuously learn, iterate, and improve.
+My approach:
 
-## Let's Connect
+- Think from first principles.
+- Understand systems beyond their abstractions.
+- Build with intention.
+- Experiment relentlessly.
+- Never stop learning.
 
-Interested in collaborating on AI infrastructure, developer tools, automation, and early-stage technology products.
+## 🎯 Mission
+
+To become an exceptional software engineer and contribute to the next generation of intelligent, decentralized, and scalable technology.
+
+Always building. Always learning. Always evolving.
+
