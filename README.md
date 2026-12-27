@@ -1,107 +1,46 @@
+
 # Hey, I'm Israel 👋
 
-I'm an SDR at Datadog, a former car + solar salesperson, and an AI/Web3 learner building practical tools at the intersection of **sales, automation, distribution, and investing**.
+I'm building at the intersection of software engineering, artificial intelligence, and business.
 
-I'm trying to build in public, ship useful projects, and get better every week.
+Currently an SDR at Datadog, with a background in sales, go-to-market strategy, and customer acquisition. My focus is translating real-world business problems into practical software solutions.
 
----
+## Areas of Focus
 
-## What I'm focused on
+- AI infrastructure and agentic systems
+- Full-stack application development
+- API design and workflow automation
+- LLM orchestration and model routing
+- Blockchain, DeFi, and on-chain applications
+- Product development and distribution strategy
 
-- **AI automation** — tools that save time, revive leads, summarize work, and make follow-up easier
-- **Sales + distribution** — studying how companies actually got their first users and customers
-- **Crypto / Web3** — learning the technical side of crypto, DeFi, wallets, on-chain data, and trading systems
-- **Investing research** — building workflows to think more clearly about companies, markets, and risk
-- **Operator projects** — turning messy ideas into small, real products instead of just talking about them
+## Current Projects
 
----
+### [BYOK](https://github.com/0xisraekl/byok)
+A local-first model-routing proxy for AI agent frameworks, focused on balancing inference quality, computational cost, and data privacy across multiple model providers.
 
-## What I'm building
+### howtheygot.com
+A research project exploring how companies acquire their first customers, identify distribution channels, and develop repeatable growth mechanisms.
 
-### [`byok`](https://github.com/0xisraekl/byok)
+## Technical Interests & Stack
 
-A local-first model-routing proxy for AI agent frameworks.
+- Languages: Python, JavaScript, TypeScript, SQL
+- Frontend: React, Next.js, Tailwind CSS
+- Backend: FastAPI, Node.js, REST APIs
+- Databases: PostgreSQL, Supabase, SQLite
+- Infrastructure: Git, GitHub, Docker, Vercel
+- AI: LLM integration, intelligent agents, and automation
 
-The idea: route each task to the best model in your pool — local models for private/simple work, stronger models for coding/reasoning, and cheaper models when quality doesn't need to be maxed out.
+I'm actively developing my engineering skills through hands-on projects, structured computer science education, and open-source development.
 
-Why I care: I use AI agents heavily and kept running into the same problem — one model is never the best choice for every task.
+## Engineering Philosophy
 
-### `howtheygot.com`
+- Build around real problems.
+- Prioritize simplicity and maintainability.
+- Understand the systems behind the abstractions.
+- Validate ideas through experimentation.
+- Continuously learn, iterate, and improve.
 
-A distribution research project about how companies got their first users.
+## Let's Connect
 
-I'm interested in the real early wedge:
-
-- first channel
-- first audience
-- first trust signal
-- first growth loop
-- what founders/operators can copy
-
----
-
-## Why I'm learning to code
-
-I want to build leverage.
-
-Sales taught me how much distribution, timing, persistence, and psychology matter. AI gives me a way to turn those lessons into software.
-
-My goal is to become the kind of operator who can:
-
-1. spot a painful workflow,
-2. build a simple tool for it,
-3. test it with real users,
-4. improve it fast,
-5. and eventually turn it into income or equity.
-
----
-
-## Current stack I'm learning
-
-- **Frontend:** Next.js, React, Tailwind CSS
-- **Backend:** Python, FastAPI, Node.js
-- **Databases:** Supabase, Postgres, SQLite
-- **AI tools:** Hermes, Claude, Codex, GPT, Gemini, Perplexity
-- **Workflow:** GitHub, Cursor, Vercel, APIs, automation scripts
-
----
-
-## How I work
-
-I'm using AI as a dev team while I learn:
-
-- **Hermes** as CTO / project manager / reviewer
-- **Claude** for architecture and frontend/full-stack building
-- **Codex** for implementation, debugging, and tests
-- **Perplexity** for current research
-- **Gemini/GPT** for critique, second opinions, and writing
-
-The goal is not to let AI replace learning.
-
-The goal is to use AI to ship faster while I understand what I'm building.
-
----
-
-## Things I like
-
-- AI agents and automation
-- Sales systems and distribution strategy
-- Startups and business models
-- Crypto, DeFi, and Web3
-- Investing and market research
-- Building practical tools that can make money
-- Learning in public
-
----
-
-## Current mission
-
-Build a portfolio of real projects that shows I can combine:
-
-- sales experience
-- AI automation
-- distribution thinking
-- crypto/Web3 curiosity
-- and practical software building
-
-If you're building around AI agents, distribution, sales automation, or Web3 tooling, I'm always down to learn and connect.
+Interested in collaborating on AI infrastructure, developer tools, automation, and early-stage technology products.
